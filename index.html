@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy — FCPS Pediatrics</title>
+<meta name="description" content="Privacy Policy for the FCPS Pediatrics Android application.">
+<style>
+  :root {
+    --bg: #f6f8fb;
+    --surface: #ffffff;
+    --text: #1c2333;
+    --text-muted: #5a6478;
+    --heading: #0f2a4a;
+    --accent: #1766b0;
+    --accent-soft: #e8f1fb;
+    --border: #e3e8f0;
+    --code-bg: #eef2f7;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0f1420;
+      --surface: #161d2c;
+      --text: #dbe2ee;
+      --text-muted: #9aa5ba;
+      --heading: #ffffff;
+      --accent: #5aa6e8;
+      --accent-soft: #1c2a3d;
+      --border: #2a3344;
+      --code-bg: #1e2635;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+    font-size: 16px;
+    -webkit-font-smoothing: antialiased;
+  }
+  header {
+    background: var(--surface);
+    border-bottom: 1px solid var(--border);
+    padding: 28px 20px 24px;
+  }
+  .header-inner {
+    max-width: 760px;
+    margin: 0 auto;
+  }
+  .app-icon-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 14px;
+  }
+  .app-icon {
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    background: linear-gradient(135deg, var(--accent), #0f3f6e);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: 700;
+    font-size: 18px;
+    flex-shrink: 0;
+  }
+  .app-name {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+  }
+  h1 {
+    margin: 0 0 6px;
+    font-size: 1.7rem;
+    color: var(--heading);
+    letter-spacing: -0.01em;
+  }
+  .dates {
+    font-size: 0.9rem;
+    color: var(--text-muted);
+  }
+  main {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 28px 20px 60px;
+  }
+  .intro {
+    background: var(--accent-soft);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 16px 18px;
+    margin-bottom: 28px;
+    font-size: 0.95rem;
+    color: var(--text);
+  }
+  nav.toc {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 16px 20px;
+    margin-bottom: 32px;
+  }
+  nav.toc h2 {
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--text-muted);
+    margin: 0 0 10px;
+  }
+  nav.toc ol {
+    margin: 0;
+    padding-left: 20px;
+    columns: 1;
+  }
+  nav.toc li { margin-bottom: 6px; font-size: 0.92rem; }
+  nav.toc a { color: var(--accent); text-decoration: none; }
+  nav.toc a:hover { text-decoration: underline; }
+  section {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 22px 20px;
+    margin-bottom: 18px;
+    scroll-margin-top: 16px;
+  }
+  section h2 {
+    font-size: 1.15rem;
+    color: var(--heading);
+    margin: 0 0 12px;
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+  }
+  section h2 .num {
+    color: var(--accent);
+    font-variant-numeric: tabular-nums;
+  }
+  section h3 {
+    font-size: 0.98rem;
+    color: var(--heading);
+    margin: 18px 0 6px;
+  }
+  p { margin: 0 0 12px; }
+  p:last-child { margin-bottom: 0; }
+  ul, ol { padding-left: 22px; margin: 0 0 12px; }
+  li { margin-bottom: 6px; }
+  .field-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 10px 0 16px;
+    font-size: 0.9rem;
+  }
+  .field-table th, .field-table td {
+    text-align: left;
+    padding: 8px 10px;
+    border-bottom: 1px solid var(--border);
+    vertical-align: top;
+  }
+  .field-table th {
+    color: var(--text-muted);
+    font-weight: 600;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  code, .mono {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    background: var(--code-bg);
+    padding: 1px 6px;
+    border-radius: 5px;
+    font-size: 0.86em;
+  }
+  a { color: var(--accent); }
+  .note {
+    border-left: 3px solid var(--accent);
+    background: var(--accent-soft);
+    padding: 10px 14px;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    margin: 12px 0;
+  }
+  .contact-card {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    font-size: 0.95rem;
+  }
+  .contact-card .label { color: var(--text-muted); font-size: 0.82rem; text-transform: uppercase; letter-spacing: 0.03em; }
+  footer {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 10px 20px 50px;
+    color: var(--text-muted);
+    font-size: 0.85rem;
+    text-align: center;
+  }
+  @media (min-width: 640px) {
+    h1 { font-size: 2rem; }
+    section { padding: 26px 30px; }
+    header { padding: 36px 24px 28px; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <div class="app-icon-row">
+      <div class="app-icon">FP</div>
+      <div class="app-name">FCPS Pediatrics — Android App</div>
+    </div>
+    <h1>Privacy Policy</h1>
+    <div class="dates">Effective date: December 7, 2026 &nbsp;·&nbsp; Last updated: December 7, 2026</div>
+  </div>
+</header>
+
+<main>
+
+  <div class="intro">
+    This Privacy Policy explains what information the FCPS Pediatrics Android application ("the App") collects, how it is used, who can access it, and the choices available to you. The App is developed and maintained by an individual developer, Muhammad Tahir, operating independently (not as a registered company).
+  </div>
+
+  <nav class="toc" aria-label="Table of contents">
+    <h2>Contents</h2>
+    <ol>
+      <li><a href="#info-we-collect">Information We Collect</a></li>
+      <li><a href="#supabase">Supabase Authentication &amp; Database</a></li>
+      <li><a href="#subscriptions">Subscriptions &amp; Payment Verification</a></li>
+      <li><a href="#device">Device Identification &amp; One-Account-Per-Device Policy</a></li>
+      <li><a href="#admin">Admin Approval, Suspension &amp; Account Management</a></li>
+      <li><a href="#storage-security">Data Storage, Security &amp; Retention</a></li>
+      <li><a href="#third-party">Third-Party Services</a></li>
+      <li><a href="#deletion">Requesting Deletion of Your Data</a></li>
+      <li><a href="#children">Children's Privacy &amp; Age Restrictions</a></li>
+      <li><a href="#changes">Changes to This Policy</a></li>
+      <li><a href="#contact">Contact Information</a></li>
+    </ol>
+  </nav>
+
+  <section id="info-we-collect">
+    <h2><span class="num">1.</span> Information We Collect</h2>
+    <p>We collect only the information necessary to create your account, verify your subscription, and protect the App's one-account-per-device licensing model. We do not knowingly collect any information beyond what is listed below.</p>
+
+    <h3>a. Account information</h3>
+    <table class="field-table">
+      <tr><th>Field</th><th>Purpose</th></tr>
+      <tr><td>Email address</td><td>Used as your login identifier via Supabase Authentication, and to contact you about your account or subscription.</td></tr>
+      <tr><td>Password</td><td>Stored in hashed form by Supabase Authentication. We never see or store your plaintext password.</td></tr>
+      <tr><td>Full name (optional profile field)</td><td>Displayed within your account profile.</td></tr>
+      <tr><td>Role (student / admin)</td><td>Determines what you can access within the App.</td></tr>
+      <tr><td>Account status (approved, suspended)</td><td>Controls whether your account can currently access App content.</td></tr>
+    </table>
+
+    <h3>b. Device information</h3>
+    <p>See <a href="#device">Section 4</a> for details on the device identifier we collect.</p>
+
+    <h3>c. Subscription information</h3>
+    <p>See <a href="#subscriptions">Section 3</a> for details on subscription and payment-related data.</p>
+
+    <div class="note">
+      We do not currently collect analytics data, advertising identifiers, crash reports, or usage/behavioral tracking data through any third-party SDK. The App's backend uses only Supabase (see Section 2).
+    </div>
+  </section>
+
+  <section id="supabase">
+    <h2><span class="num">2.</span> Supabase Authentication &amp; Database</h2>
+    <p>The App is built on <a href="https://supabase.com" target="_blank" rel="noopener">Supabase</a>, a backend-as-a-service platform, for:</p>
+    <ul>
+      <li><strong>Authentication</strong> — email and password sign-in/sign-up, session tokens, and password hashing.</li>
+      <li><strong>Database</strong> — a PostgreSQL database storing your profile, device binding, subscription, and related records described in this policy.</li>
+      <li><strong>Storage</strong> — study material files, kept in a private (non-publicly-accessible) storage bucket.</li>
+    </ul>
+    <p>Supabase acts as our data processor/sub-processor. Your data is protected by database-level access rules (Row Level Security) that restrict each account to its own records, with limited additional access for approved administrator accounts as described in Section 5. Supabase's infrastructure applies standard transport encryption (TLS) to data in transit and encryption at rest, consistent with Supabase's platform-wide practices.</p>
+    <p>Supabase's own privacy practices are described at <a href="https://supabase.com/privacy" target="_blank" rel="noopener">supabase.com/privacy</a>.</p>
+  </section>
+
+  <section id="subscriptions">
+    <h2><span class="num">3.</span> Subscriptions &amp; Payment Verification</h2>
+    <p>FCPS Pediatrics offers paid subscription plans (priced in PKR) that unlock access to App content.</p>
+    <h3>How payment currently works</h3>
+    <ul>
+      <li>Payment is made <strong>outside the App</strong>, via bank transfer, JazzCash, or EasyPaisa, using payment details the developer provides to you directly (e.g. by email or WhatsApp).</li>
+      <li>You then send proof of payment (such as a transaction ID or screenshot) to the developer through the same channel.</li>
+      <li>An administrator manually reviews this proof and activates your subscription inside the App's admin system. This activation is recorded, including which administrator activated it and when.</li>
+      <li>The App itself does <strong>not</strong> process payments, store your card or bank account details, or integrate with a payment gateway. We do not have access to your banking credentials, card numbers, or JazzCash/EasyPaisa account passwords at any point.</li>
+      <li>Subscriptions do not auto-renew; renewal requires repeating the manual payment and verification process above.</li>
+    </ul>
+    <p>We store only: the subscription plan you purchased, its start and expiry dates, its status (active, expired, or cancelled), and which administrator activated it. We do not store payment proof images or transaction screenshots within the App's database — these are only exchanged through the external channel described above (e.g. email/WhatsApp), and any copies are retained only as needed to resolve payment disputes.</p>
+  </section>
+
+  <section id="device">
+    <h2><span class="num">4.</span> Device Identification &amp; One-Account-Per-Device Policy</h2>
+    <p>To prevent a single paid account from being shared across multiple devices, the App enforces a one-account, one-device policy:</p>
+    <ul>
+      <li>When you first sign in, the App reads your device's <strong>Android ID</strong> (<code>Settings.Secure.ANDROID_ID</code>) — a device-level identifier generated by the Android operating system. It is not your phone number, IMEI, or a hardware serial number, and it generally changes if the device is factory-reset.</li>
+      <li>This Android ID is bound to your account in our database. Only one device may be bound to an account at a time.</li>
+      <li>If you need to use the App on a new or different device (e.g. you changed phones), you will need to contact the developer to have your account's device binding reset.</li>
+    </ul>
+  </section>
+
+  <section id="admin">
+    <h2><span class="num">5.</span> Admin Approval, Suspension &amp; Account Management</h2>
+    <ul>
+      <li><strong>Approval:</strong> new accounts are not automatically granted access. An administrator must mark an account as "approved" before it can use the App's content.</li>
+      <li><strong>Suspension:</strong> an administrator can suspend an account, which blocks its access without deleting its data.</li>
+      <li><strong>Audit logging:</strong> sensitive administrative actions (currently: permanent account deletion) are logged with the acting administrator's ID, the affected account, a reason, a status, and a timestamp, for accountability purposes.</li>
+      <li><strong>Permanent deletion:</strong> an administrator can permanently delete an account. Doing so removes the account's authentication record, profile, and device binding from our systems. A minimal log entry recording that the deletion occurred (which account, when, and by whom) is retained for our internal accountability records even after the account itself is deleted.</li>
+      <li>Administrator accounts are themselves subject to the same approval and suspension controls, and the system prevents removal of the last remaining administrator account.</li>
+    </ul>
+  </section>
+
+  <section id="storage-security">
+    <h2><span class="num">6.</span> Data Storage, Security &amp; Retention</h2>
+    <h3>Where your data is stored</h3>
+    <p>Your data is stored in a Supabase-hosted PostgreSQL database and storage bucket, located in Supabase's Asia-Pacific (Tokyo) region.</p>
+    <h3>Security measures</h3>
+    <ul>
+      <li>Row Level Security (RLS) is enabled on every database table, restricting access to each user's own data except where administrative access is required.</li>
+      <li>Study material files are kept in a private storage bucket, not publicly accessible.</li>
+      <li>Passwords are never stored in plain text; Supabase Authentication handles password hashing.</li>
+    </ul>
+    <p>No method of electronic storage or transmission is completely secure, and we cannot guarantee absolute security.</p>
+    <h3>Retention</h3>
+    <p>We retain your account, device binding, and subscription data for as long as your account exists. We do not automatically delete your data when a subscription expires — expiry only affects your access to content. Data is deleted only when you request account deletion (see Section 8) or if an administrator removes your account.</p>
+  </section>
+
+  <section id="third-party">
+    <h2><span class="num">7.</span> Third-Party Services</h2>
+    <p>The App currently relies on the following third party:</p>
+    <table class="field-table">
+      <tr><th>Service</th><th>Role</th></tr>
+      <tr><td>Supabase</td><td>Authentication, database, and file storage (see Section 2)</td></tr>
+    </table>
+    <p>Payment channels (bank transfer, JazzCash, EasyPaisa) are used only as a means for you to send payment and proof of payment directly to the developer outside the App; the App does not integrate with their APIs and does not transmit your data to them.</p>
+    <p>We do not currently use any advertising, analytics, or crash-reporting SDKs. If this changes in the future, this policy will be updated accordingly before such a service is introduced.</p>
+  </section>
+
+  <section id="deletion">
+    <h2><span class="num">8.</span> Requesting Deletion of Your Data</h2>
+    <p>You may request deletion of your account and associated data at any time by emailing the developer at <a href="mailto:fcpspediatrics85@gmail.com">fcpspediatrics85@gmail.com</a> from the email address associated with your account, with the subject line "Account Deletion Request."</p>
+    <p>Once verified, an administrator will permanently delete your authentication record, profile, and device binding. As noted in Section 5, a minimal internal record that a deletion occurred is retained for accountability purposes, but your personal profile data itself is removed. We aim to process deletion requests within a reasonable time after verification.</p>
+  </section>
+
+  <section id="children">
+    <h2><span class="num">9.</span> Children's Privacy &amp; Age Restrictions</h2>
+    <p>FCPS Pediatrics is designed for medical professionals and trainees preparing for the FCPS (Fellowship of College of Physicians and Surgeons) Pediatrics examinations. It is not directed at, marketed to, or intended for use by children, and we do not knowingly collect personal information from anyone under 18 years of age.</p>
+    <p>If you believe a child has provided us with personal information, please contact us at the email address below so we can take appropriate action, including deleting such information.</p>
+  </section>
+
+  <section id="changes">
+    <h2><span class="num">10.</span> Changes to This Policy</h2>
+    <p>We may update this Privacy Policy from time to time, for example to reflect changes in the App's features or data practices. The "Last updated" date at the top of this page will be revised accordingly. Continued use of the App after changes take effect constitutes acceptance of the revised policy.</p>
+  </section>
+
+  <section id="contact">
+    <h2><span class="num">11.</span> Contact Information</h2>
+    <div class="contact-card">
+      <div>
+        <div class="label">Developer</div>
+        <div>Muhammad Tahir</div>
+      </div>
+      <div>
+        <div class="label">Email</div>
+        <div><a href="mailto:fcpspediatrics85@gmail.com">fcpspediatrics85@gmail.com</a></div>
+      </div>
+      <div>
+        <div class="label">App repository</div>
+        <div><a href="https://github.com/muhammadtahir9931-gif/fcps-pediatrics" target="_blank" rel="noopener">github.com/muhammadtahir9931-gif/fcps-pediatrics</a></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  © 2026 Muhammad Tahir — FCPS Pediatrics Privacy Policy
+</footer>
+
+</body>
+</html>
